@@ -1,0 +1,13 @@
+bin/
+main
+server
+tmp/*
+tmp/runner-build/
+tmp
+
+.env
+.env.*
+
+vendor/
+
+.DS_Store
